@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0051-n-queens](https://github.com/its-vishal0887/DSA/tree/master/0051-n-queens) |
 | [0113-path-sum-ii](https://github.com/its-vishal0887/DSA/tree/master/0113-path-sum-ii) |
 | [0494-target-sum](https://github.com/its-vishal0887/DSA/tree/master/0494-target-sum) |
+| [0784-letter-case-permutation](https://github.com/its-vishal0887/DSA/tree/master/0784-letter-case-permutation) |
 ## Interactive
 |  |
 | ------- |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0345-reverse-vowels-of-a-string](https://github.com/its-vishal0887/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/its-vishal0887/DSA/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/its-vishal0887/DSA/tree/master/0443-string-compression) |
+| [0784-letter-case-permutation](https://github.com/its-vishal0887/DSA/tree/master/0784-letter-case-permutation) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/its-vishal0887/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/its-vishal0887/DSA/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1143-longest-common-subsequence](https://github.com/its-vishal0887/DSA/tree/master/1143-longest-common-subsequence) |
@@ -380,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/its-vishal0887/DSA/tree/master/0231-power-of-two) |
+| [0784-letter-case-permutation](https://github.com/its-vishal0887/DSA/tree/master/0784-letter-case-permutation) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/its-vishal0887/DSA/tree/master/1483-kth-ancestor-of-a-tree-node) |
 ## Design
 |  |
