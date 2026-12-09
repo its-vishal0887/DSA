@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0051-n-queens](https://github.com/its-vishal0887/DSA/tree/master/0051-n-queens) |
 | [0063-unique-paths-ii](https://github.com/its-vishal0887/DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/its-vishal0887/DSA/tree/master/0064-minimum-path-sum) |
+| [0090-subsets-ii](https://github.com/its-vishal0887/DSA/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/its-vishal0887/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0130-surrounded-regions](https://github.com/its-vishal0887/DSA/tree/master/0130-surrounded-regions) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/its-vishal0887/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview
 | ------- |
 | [0037-sudoku-solver](https://github.com/its-vishal0887/DSA/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/its-vishal0887/DSA/tree/master/0051-n-queens) |
+| [0090-subsets-ii](https://github.com/its-vishal0887/DSA/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/its-vishal0887/DSA/tree/master/0113-path-sum-ii) |
 | [0494-target-sum](https://github.com/its-vishal0887/DSA/tree/master/0494-target-sum) |
 | [0784-letter-case-permutation](https://github.com/its-vishal0887/DSA/tree/master/0784-letter-case-permutation) |
@@ -381,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview
 ## Bit Manipulation
 |  |
 | ------- |
+| [0090-subsets-ii](https://github.com/its-vishal0887/DSA/tree/master/0090-subsets-ii) |
 | [0231-power-of-two](https://github.com/its-vishal0887/DSA/tree/master/0231-power-of-two) |
 | [0784-letter-case-permutation](https://github.com/its-vishal0887/DSA/tree/master/0784-letter-case-permutation) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/its-vishal0887/DSA/tree/master/1483-kth-ancestor-of-a-tree-node) |
