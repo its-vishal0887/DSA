@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0002-add-two-numbers](https://github.com/its-vishal0887/DSA/tree/master/0002-add-two-numbers) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/its-vishal0887/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/its-vishal0887/DSA/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/its-vishal0887/DSA/tree/master/0326-power-of-three) |
 | [0382-linked-list-random-node](https://github.com/its-vishal0887/DSA/tree/master/0382-linked-list-random-node) |
 | [0877-stone-game](https://github.com/its-vishal0887/DSA/tree/master/0877-stone-game) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/its-vishal0887/DSA/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0025-reverse-nodes-in-k-group](https://github.com/its-vishal0887/DSA/tree/master/0025-reverse-nodes-in-k-group) |
 | [0206-reverse-linked-list](https://github.com/its-vishal0887/DSA/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/its-vishal0887/DSA/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/its-vishal0887/DSA/tree/master/0326-power-of-three) |
 ## Two Pointers
 |  |
 | ------- |
