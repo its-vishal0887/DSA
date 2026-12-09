@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0877-stone-game](https://github.com/its-vishal0887/DSA/tree/master/0877-stone-game) |
 | [0931-minimum-falling-path-sum](https://github.com/its-vishal0887/DSA/tree/master/0931-minimum-falling-path-sum) |
 | [0983-minimum-cost-for-tickets](https://github.com/its-vishal0887/DSA/tree/master/0983-minimum-cost-for-tickets) |
+| [1137-n-th-tribonacci-number](https://github.com/its-vishal0887/DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/its-vishal0887/DSA/tree/master/1143-longest-common-subsequence) |
 | [1155-number-of-dice-rolls-with-target-sum](https://github.com/its-vishal0887/DSA/tree/master/1155-number-of-dice-rolls-with-target-sum) |
 | [1162-as-far-from-land-as-possible](https://github.com/its-vishal0887/DSA/tree/master/1162-as-far-from-land-as-possible) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0382-linked-list-random-node](https://github.com/its-vishal0887/DSA/tree/master/0382-linked-list-random-node) |
 | [0877-stone-game](https://github.com/its-vishal0887/DSA/tree/master/0877-stone-game) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/its-vishal0887/DSA/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1137-n-th-tribonacci-number](https://github.com/its-vishal0887/DSA/tree/master/1137-n-th-tribonacci-number) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/its-vishal0887/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Minimax
 |  |
@@ -481,4 +483,8 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/its-vishal0887/DSA/tree/master/0175-combine-two-tables) |
+## Memoization
+|  |
+| ------- |
+| [1137-n-th-tribonacci-number](https://github.com/its-vishal0887/DSA/tree/master/1137-n-th-tribonacci-number) |
 <!---LeetCode Topics End-->
