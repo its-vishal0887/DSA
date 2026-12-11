@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0037-sudoku-solver](https://github.com/its-vishal0887/DSA/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/its-vishal0887/DSA/tree/master/0039-combination-sum) |
 | [0045-jump-game-ii](https://github.com/its-vishal0887/DSA/tree/master/0045-jump-game-ii) |
+| [0046-permutations](https://github.com/its-vishal0887/DSA/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/its-vishal0887/DSA/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/its-vishal0887/DSA/tree/master/0051-n-queens) |
 | [0063-unique-paths-ii](https://github.com/its-vishal0887/DSA/tree/master/0063-unique-paths-ii) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview
 | ------- |
 | [0037-sudoku-solver](https://github.com/its-vishal0887/DSA/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/its-vishal0887/DSA/tree/master/0039-combination-sum) |
+| [0046-permutations](https://github.com/its-vishal0887/DSA/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/its-vishal0887/DSA/tree/master/0051-n-queens) |
 | [0090-subsets-ii](https://github.com/its-vishal0887/DSA/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/its-vishal0887/DSA/tree/master/0113-path-sum-ii) |
