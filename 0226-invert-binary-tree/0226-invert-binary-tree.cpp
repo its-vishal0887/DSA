@@ -11,13 +11,14 @@
  */
 class Solution {
 public:
+    void swapNode(TreeNode* &root){
+        if(root == NULL) return;
+        swapNode(root->left);
+        swapNode(root->right);
+        swap(root->right, root->left);
+    }
     TreeNode* invertTree(TreeNode* root) {
-        if(root == NULL) return NULL;
-        TreeNode* temp = root->left;
-        root->left = root->right;
-        root->right = temp;
-        invertTree(root->left);
-        invertTree(root->right);
-        return root;
+        swapNode(root);
+        return root;       
     }
 };
