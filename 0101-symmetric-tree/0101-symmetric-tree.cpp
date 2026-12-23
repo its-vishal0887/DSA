@@ -11,16 +11,18 @@
  */
 class Solution {
 public:
-    bool solve(TreeNode* left, TreeNode* right){
-        if(left == NULL && right == NULL) return true;
-        if(left == NULL || right == NULL) return false;
-        if(left->val != right->val) return false;
-        bool l = solve(left->left, right->right);
-        bool r = solve(left->right, right->left);
-        return l && r;
+    bool solve(TreeNode* &p , TreeNode* &q){
+        if(p == NULL && q == NULL) return true;
+        if((p == NULL && q != NULL) || (p != NULL && q == NULL)) return false;
+        if(p->val != q->val) return false;
+        // if(p->val == q->val) return true;
+        bool left = solve(p->left, q->right);
+        if(!left) return false;
+        bool right = solve(p->right, q->left);
+        if(!right) return false;
+        return true;
     }
-    bool isSymmetric(TreeNode* root) {
-        if(root == NULL) return true;
+    bool isSymmetric(TreeNode* root ) {
         return solve(root->left, root->right);
     }
 };
