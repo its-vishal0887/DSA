@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/its-vishal0887/DSA/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/its-vishal0887/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/its-vishal0887/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3842-toggle-light-bulbs](https://github.com/its-vishal0887/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/its-vishal0887/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/its-vishal0887/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1691-maximum-height-by-stacking-cuboids](https://github.com/its-vishal0887/DSA/tree/master/1691-maximum-height-by-stacking-cuboids) |
+| [3842-toggle-light-bulbs](https://github.com/its-vishal0887/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0208-implement-trie-prefix-tree](https://github.com/its-vishal0887/DSA/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/its-vishal0887/DSA/tree/master/0242-valid-anagram) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/its-vishal0887/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
+| [3842-toggle-light-bulbs](https://github.com/its-vishal0887/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Dancing Links
 |  |
 | ------- |
@@ -516,4 +519,8 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [1137-n-th-tribonacci-number](https://github.com/its-vishal0887/DSA/tree/master/1137-n-th-tribonacci-number) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/its-vishal0887/DSA/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
