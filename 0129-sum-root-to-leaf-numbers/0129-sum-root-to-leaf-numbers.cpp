@@ -11,25 +11,31 @@
  */
 class Solution {
 public:
-    void solve(TreeNode* &root, vector<string>&st, string &str){
-        if(root == NULL) return;
-        str += to_string(root->val);
-        if(root->left == NULL && root->right == NULL){
-            st.push_back(str);
+    void solve(TreeNode* root,string temp,vector<string>&str){
+        if(root == NULL) {
+            return;
         }
-        solve(root->left, st, str);
-        solve(root->right, st, str);
-        str.pop_back();
+        temp += to_string(root->val);
+        if(root->left == NULL && root->right == NULL){
+            str.push_back(temp);
+        }
+        solve(root->left, temp, str);
+        solve(root->right, temp, str);
+        temp.pop_back();
     }
-    int sumNumbers(TreeNode* root) {
-        vector<string>st;
-        string str = "";
-        solve(root, st, str);
 
+    int res(vector<string>&ans){
         int sum = 0;
-        for(auto &x : st){
-            sum += std::stoi(x);
+        for(auto x : ans){
+            sum += stoi(x);
         }
         return sum;
+    }
+
+    int sumNumbers(TreeNode* root) {
+        vector<string>arr;
+        string temp = "";
+        solve(root, temp, arr);
+        return res(arr);
     }
 };
