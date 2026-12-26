@@ -264,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0543-diameter-of-binary-tree](https://github.com/its-vishal0887/DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/its-vishal0887/DSA/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/its-vishal0887/DSA/tree/master/0662-maximum-width-of-binary-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/its-vishal0887/DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/its-vishal0887/DSA/tree/master/1483-kth-ancestor-of-a-tree-node) |
 ## Depth-First Search
 |  |
@@ -294,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0802-find-eventual-safe-states](https://github.com/its-vishal0887/DSA/tree/master/0802-find-eventual-safe-states) |
 | [1020-number-of-enclaves](https://github.com/its-vishal0887/DSA/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/its-vishal0887/DSA/tree/master/1254-number-of-closed-islands) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/its-vishal0887/DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/its-vishal0887/DSA/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/its-vishal0887/DSA/tree/master/1559-detect-cycles-in-2d-grid) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/its-vishal0887/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -323,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview
 | [1091-shortest-path-in-binary-matrix](https://github.com/its-vishal0887/DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/its-vishal0887/DSA/tree/master/1162-as-far-from-land-as-possible) |
 | [1254-number-of-closed-islands](https://github.com/its-vishal0887/DSA/tree/master/1254-number-of-closed-islands) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/its-vishal0887/DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/its-vishal0887/DSA/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/its-vishal0887/DSA/tree/master/1559-detect-cycles-in-2d-grid) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/its-vishal0887/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -348,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0543-diameter-of-binary-tree](https://github.com/its-vishal0887/DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/its-vishal0887/DSA/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/its-vishal0887/DSA/tree/master/0662-maximum-width-of-binary-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/its-vishal0887/DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
