@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview
 | [1679-max-number-of-k-sum-pairs](https://github.com/its-vishal0887/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1691-maximum-height-by-stacking-cuboids](https://github.com/its-vishal0887/DSA/tree/master/1691-maximum-height-by-stacking-cuboids) |
 | [1732-find-the-highest-altitude](https://github.com/its-vishal0887/DSA/tree/master/1732-find-the-highest-altitude) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/its-vishal0887/DSA/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/its-vishal0887/DSA/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/its-vishal0887/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/its-vishal0887/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview
 | [1143-longest-common-subsequence](https://github.com/its-vishal0887/DSA/tree/master/1143-longest-common-subsequence) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/its-vishal0887/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1768-merge-strings-alternately](https://github.com/its-vishal0887/DSA/tree/master/1768-merge-strings-alternately) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/its-vishal0887/DSA/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [3894-traffic-signal-color](https://github.com/its-vishal0887/DSA/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/its-vishal0887/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/its-vishal0887/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1691-maximum-height-by-stacking-cuboids](https://github.com/its-vishal0887/DSA/tree/master/1691-maximum-height-by-stacking-cuboids) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/its-vishal0887/DSA/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [3842-toggle-light-bulbs](https://github.com/its-vishal0887/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
@@ -201,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0208-implement-trie-prefix-tree](https://github.com/its-vishal0887/DSA/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/its-vishal0887/DSA/tree/master/0242-valid-anagram) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/its-vishal0887/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/its-vishal0887/DSA/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [3842-toggle-light-bulbs](https://github.com/its-vishal0887/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Dancing Links
 |  |
